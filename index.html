@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WIRELESS: The Evolution of Mobile Communication, 1G to 7G</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="navProgress"></div>
+    <header class="nav-main">
+        <div class="nav-row">
+            <a class="brand" href="#portal"><span class="logo-tile"><svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M2 14Q6 4 10 12T17 12T22 9" />
+                    </svg></span>Wireless</a>
+            <nav id="navOverlay" class="nav-overlay" aria-label="Sections"><a class="nav-link" href="#portal">Home</a><a
+                    class="nav-link" href="#deck">Cards</a><a class="nav-link" href="#chapters">Timeline</a><a
+                    class="nav-link" href="#roster">Roster</a><a class="nav-link" href="#compare">Compare</a><a
+                    class="nav-link" href="#futures">Future</a><a class="nav-link" href="#sources">Sources</a></nav>
+            <a class="btn-pill teal-btn" href="#chapters">Start at 1G</a>
+            <button id="navMenuBtn" class="nav-menu-btn" aria-expanded="false" aria-label="Open menu">☰</button>
+        </div>
+        <div class="gen-bar"><button class="gen-label" data-gen="1G">1G</button><button class="gen-label"
+                data-gen="2G">2G</button><button class="gen-label" data-gen="3G">3G</button><button class="gen-label"
+                data-gen="4G">4G</button><button class="gen-label" data-gen="5G">5G</button><button class="gen-label"
+                data-gen="6G">6G</button><button class="gen-label" data-gen="7G">7G</button></div>
+    </header>
+    <main>
+        <section id="portal">
+            <div class="portal-stage">
+                <canvas id="signalFieldCanvas" role="img"
+                    aria-label="Radio signal changing from analog waves to a mesh network"></canvas>
+                <div class="portal-duotone"></div>
+                <div class="portal-panel-left"><svg class="confetti drift" style="left:5%;top:34%;width:76px"
+                        viewBox="0 0 100 100" aria-hidden="true">
+                        <path d="M50 8L94 88H6Z" fill="#ff5b57" stroke="#17140d" stroke-width="5"
+                            stroke-linejoin="round" stroke-linecap="round" />
+                    </svg><svg class="confetti sway" style="right:8%;top:30%;width:70px" viewBox="0 0 100 100"
+                        aria-hidden="true">
+                        <path d="M10 90V10A80 80 0 0 1 90 90Z" fill="#12b3a4" stroke="#17140d" stroke-width="5"
+                            stroke-linejoin="round" stroke-linecap="round" />
+                    </svg><svg class="confetti spin" style="left:34%;top:6%;width:64px" viewBox="0 0 100 100"
+                        aria-hidden="true">
+                        <circle cx="50" cy="50" r="42" fill="#ffc531" stroke="#17140d" stroke-width="5"
+                            stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 12" />
+                    </svg><svg class="confetti sway" style="left:4%;top:7%;width:110px" viewBox="0 0 100 100"
+                        aria-hidden="true">
+                        <path d="M8 60Q24 20 42 55T74 45T94 40" fill="none" stroke="#17140d" stroke-width="13"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M8 60Q24 20 42 55T74 45T94 40" fill="none" stroke="#17140d" stroke-width="5"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg><svg class="confetti bob" style="right:18%;bottom:8%;width:30px" viewBox="0 0 100 100"
+                        aria-hidden="true">
+                        <circle cx="50" cy="50" r="40" fill="#12b3a4" stroke="#17140d" stroke-width="5"
+                            stroke-linejoin="round" stroke-linecap="round" />
+                    </svg>
+                    <div class="hero-copy">
+                        <p class="eyebrow">1979 to the next frontier</p>
+                        <p class="hero-head">Seven generations of <span class="mark">cutting</span> the <span
+                                class="mark teal-mark">cord.</span></p>
+                        <p class="hero-lead">From eavesdroppable analog calls to beams aimed at your phone, and the
+                            ideas that are not real yet.</p>
+                        <div class="hero-cta"><a class="btn-pill coral-btn" href="#chapters">Explore the timeline</a><a
+                                class="btn-pill" href="#compare">Compare speeds</a></div>
+                    </div>
+                </div>
+                <div class="portal-panel-right"><svg class="confetti spin" style="right:6%;top:9%;width:66px"
+                        viewBox="0 0 100 100" aria-hidden="true">
+                        <path d="M38 8H62V38H92V62H62V92H38V62H8V38H38Z" fill="#6b5be6" stroke="#17140d"
+                            stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+                    </svg><svg class="confetti bob" style="left:6%;top:32%;width:88px" viewBox="0 0 100 100"
+                        aria-hidden="true">
+                        <path d="M8 66A42 42 0 0 1 92 66Z" fill="#ffc531" stroke="#17140d" stroke-width="5"
+                            stroke-linejoin="round" stroke-linecap="round" />
+                    </svg><svg class="confetti bob" style="right:5%;top:34%;width:110px" viewBox="0 0 100 100"
+                        aria-hidden="true">
+                        <path d="M6 62L28 36L50 62L72 36L94 62" fill="none" stroke="#17140d" stroke-width="18"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M6 62L28 36L50 62L72 36L94 62" fill="none" stroke="#3aa0ff" stroke-width="10"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg><svg class="confetti spin" style="left:12%;top:6%;width:72px" viewBox="0 0 100 100"
+                        aria-hidden="true">
+                        <defs>
+                            <pattern id="st" width="14" height="14" patternUnits="userSpaceOnUse"
+                                patternTransform="rotate(45)">
+                                <rect width="14" height="14" fill="#f5efe2" />
+                                <rect width="7" height="14" fill="#ff5b57" />
+                            </pattern>
+                        </defs>
+                        <circle cx="50" cy="50" r="42" fill="url(#st)" stroke="#17140d" stroke-width="5"
+                            stroke-linejoin="round" stroke-linecap="round" />
+                    </svg>
+                    <div class="mock" aria-hidden="true">
+                        <div class="mock-top"><span></span><span></span><span></span>Peak data rate, not to scale</div>
+                        <div class="mock-body">
+                            <div class="mock-chart"><i style="--h:8%;--c:#ffc531"><b>1G</b></i><i
+                                    style="--h:24%;--c:#ff5b57"><b>2G</b></i><i
+                                    style="--h:44%;--c:#6b5be6"><b>3G</b></i><i
+                                    style="--h:64%;--c:#12b3a4"><b>4G</b></i><i
+                                    style="--h:82%;--c:#3aa0ff"><b>5G</b></i><i style="--h:96%;--c:#fff"><b>6G</b></i>
+                            </div>
+                            <p class="check on">1G to 5G: established</p>
+                            <p class="check half">6G: projection</p>
+                            <p class="check">7G: speculation</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portal-dot-amber"></div>
+                <div class="portal-dot-teal"></div>
+                <h1 id="portalTitle"><span data-part="wire">WIRE</span><span data-part="less">LESS</span></h1>
+                <div class="portal-metadata-br">
+                    <div id="portalCurrentGen"></div>
+                    <div id="portalCurrentEra"></div>
+                </div>
+                <div class="portal-scroll-hint">Scroll to open ↓</div>
+            </div>
+        </section>
+
+        <section id="statement" class="section">
+            <div class="statement-spectrum" aria-hidden="true"></div>
+            <h2 class="statement-heading">Forty years of <span class="mark">invisible</span> infrastructure.</h2>
+            <div class="statement-stats">
+                <div class="stat-item">
+                    <div class="stat-value" data-stat="speedJump">0</div>
+                    <div class="stat-label">peak rate jump, 1G to 5G target</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" data-stat="yearsFrom1Gto5G">0</div>
+                    <div class="stat-label">years from 1G to 5G</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" data-stat="device5GTarget">0</div>
+                    <div class="stat-label">devices per km², 5G target</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" data-stat="generations">0</div>
+                    <div class="stat-label">generations, two not yet real</div>
+                </div>
+            </div>
+        </section>
+
+        <div class="logo-strip"><strong>Sources
+                consulted</strong><span>ITU-R</span><span>3GPP</span><span>GSMA</span><span>Ericsson</span><span>DoT
+                India</span><span>Nokia Bell Labs</span></div>
+
+        <section id="deck" class="section">
+            <div class="deck-container">
+                <div class="deck-left">
+                    <h2>Flick through <span class="mark teal-mark">time.</span></h2>
+                    <p>Drag the top card, use the arrow keys, or tap a dot.</p>
+                    <div class="deck-buttons"><button id="deckStartBtn" class="btn-pill coral-btn">Start from
+                            1G</button><button id="deckJump6GBtn" class="btn-pill">Jump to 6G</button></div>
+                    <div id="deckLive" class="visually-hidden" aria-live="polite"></div>
+                </div>
+                <div class="deck-right">
+                    <div id="deckStack" class="deck-stack" tabindex="0" role="region" aria-label="Generation cards">
+                    </div>
+                    <div id="deckDots" class="deck-dots" role="tablist"></div>
+                </div>
+            </div>
+        </section>
+
+        <div id="chapters"></div>
+
+        <section id="roster" class="section">
+            <div class="wrap narrow">
+                <h2>Every generation, <span class="mark">side by side.</span></h2>
+                <div id="rosterFilters"></div>
+                <div id="rosterRows"></div>
+            </div>
+        </section>
+
+        <section id="compare" class="section">
+            <div class="wrap">
+                <h2>Put them <span class="mark teal-mark">head to head.</span></h2>
+                <div class="compare-subsection">
+                    <h3>Milestones</h3>
+                    <div class="table-wrap">
+                        <table id="milestonesTable">
+                            <thead>
+                                <tr>
+                                    <th><button class="sort-btn" data-sort="year">Year</button></th>
+                                    <th>Event</th>
+                                    <th>Place</th>
+                                    <th><button class="sort-btn" data-sort="generation">Gen</button></th>
+                                </tr>
+                            </thead>
+                            <tbody id="milestonesBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="compare-subsection">
+                    <h3>Feature matrix</h3>
+                    <div id="matrixToggles"></div>
+                    <div class="table-wrap">
+                        <table id="matrixTable"></table>
+                    </div>
+                </div>
+                <div class="compare-subsection">
+                    <h3>Duel</h3>
+                    <div class="duel-controls"><select id="duelGen1"
+                            aria-label="First generation"></select><b>vs</b><select id="duelGen2"
+                            aria-label="Second generation"></select></div>
+                    <div id="duelView"></div>
+                </div>
+                <div class="compare-subsection card">
+                    <h3>Download race</h3>
+                    <p>File size: <strong id="fileSizeReadout"></strong></p>
+                    <input type="range" id="fileSizeSlider" class="demo-range" min="0" max="100" aria-label="File size">
+                    <div class="race-presets"><button class="demo-btn" data-preset-mb="5">5 MB song</button><button
+                            class="demo-btn" data-preset-mb="1000">1 GB video</button><button class="demo-btn"
+                            data-preset-mb="50000">50 GB game</button></div>
+                    <div id="downloadRaceBars"></div>
+                    <p class="small">Theoretical peak rates; real networks are slower. Bar length uses a log scale.</p>
+                </div>
+                <div class="compare-subsection card">
+                    <h3>Peak data rate, log scale</h3>
+                    <div class="chart-wrap"><svg id="dataRateChart" viewBox="0 0 1000 400" role="img"
+                            aria-label="Peak data rate by generation"></svg></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="futures" class="section">
+            <div class="wrap">
+                <h2>What is <span class="mark">not</span> here yet.</h2>
+                <div class="futures-grid">
+                    <div class="futures-panel p6"><span class="status-tag teal">Projection</span>
+                        <h3>6G</h3>
+                        <h4>Envisioned uses</h4>
+                        <ul id="futures6GEnvisioned"></ul>
+                        <h4>Who is working on it</h4>
+                        <ul id="futures6GBodies"></ul>
+                        <h4>Targets, not measurements</h4>
+                        <ul id="futures6GTargets"></ul>
+                        <h4>Open challenges</h4>
+                        <ul id="futures6GChallenges"></ul>
+                    </div>
+                    <div class="futures-panel p7"><span class="status-tag teal">Speculative</span>
+                        <h3>7G</h3>
+                        <h4>Ideas under discussion</h4>
+                        <ul id="futures7GIdeas"></ul>
+                        <h4>Why it stays speculative</h4>
+                        <ul id="futures7GLimits"></ul>
+                    </div>
+                </div>
+                <div class="futures-quiz">
+                    <h3>Fact or projection?</h3>
+                    <div id="quizItems"></div>
+                    <div id="quizScore" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sources" class="section">
+            <div class="wrap narrow">
+                <h2>Sources</h2>
+                <ol id="sourcesList" class="sources-list"></ol>
+            </div>
+        </section>
+
+        <footer class="close-section">
+            <div class="close-inner">
+                <h2>Signal received.</h2><button id="closeBackBtn" class="btn-pill coral-btn">Replay from
+                    1G</button><button id="closeSourcesBtn" class="btn-pill">Check the sources</button>
+            </div>
+        </footer>
+    </main>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
